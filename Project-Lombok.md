@@ -1,8 +1,6 @@
 ### Project Lombok
 Download link: https://projectlombok.org/
 
-## 주요 Annotation
-
 ***
 # @NonNull
   이 Annotation이 붙은 변수는 절대 null이여선 안되게 하며, null일 경우 Exception을 발생시킨다.
